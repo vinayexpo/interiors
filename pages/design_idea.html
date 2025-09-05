@@ -3,15 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/CSS/style.css">
+    <title>Interior Design Ideas</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/footer.css">
+    <link rel="stylesheet" href="../CSS/main.css">
 </head>
 <body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
      <section class="nav-bar" id="nav-bar">
         <nav>
         <div class="nav-bar-container">
             <div class="nav-bar-left">
                 <a href=""><img src="" alt="logo"></a>
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-menu" id="hamburgerToggle" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
                 <div class="dropdown" id="myDropdown" tabindex="0">
                  <a href="/pages/design_idea.html" class="dropdown-button" aria-haspopup="true" id="ddBtn">
                  Design Idea<span class="chev" aria-hidden="true"></span>
@@ -38,13 +48,8 @@
                         <a href="#" role="menuitem">Staircase Designs</a>
                         <a href="#" role="menuitem">Door Designs</a>
                         </div>
-                      
-                        
-                        
                  </div>
             </div>
-               
-                
                 <a href="">Cities</a>
                 <a href="">Trends</a>
                 <a href="">Guides</a>
@@ -59,8 +64,30 @@
             </div>
         </div>
     </nav>
+    
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <div class="mobile-nav-content">
+            <button class="close-mobile-nav" id="closeMobileNav">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="/index.html">Home</a>
+                <a href="/pages/design_idea.html">Design Ideas</a>
+                <a href="#">Cities</a>
+                <a href="#">Trends</a>
+                <a href="#">Guides</a>
+                <a href="#">Kitchen Price Calculator</a>
+                <a href="#">Our Portfolio</a>
+                <a href="#">More</a>
+            </nav>
+            <div class="mobile-nav-actions">
+                <a href="#" class="mobile-cta">STORE</a>
+                <a href="#" class="mobile-cta primary">Get Free Estimate</a>
+            </div>
+        </div>
+    </div>
     </section>
      
+    <main id="main-content">
     <section>
         <div class="wrap">
             <div class="hero-link">
@@ -157,6 +184,7 @@
     }
   </script>
 
-    <script src="/JS/script.js"></script>
+    <script src="../JS/script.js"></script>
+</main>
 </body>
 </html>
