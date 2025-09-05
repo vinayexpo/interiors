@@ -1,0 +1,137 @@
+   <option value="Wardrobe Designs">Wardrobe Designs</option>
+                    <option value="Modular Kitchen Designs">Modular Kitchen Designs</option>
+                    <option value="Living Room Designs">Living Room Designs</option>
+                    <option value="Master Bedroom Designs">Master Bedroom Designs</option>
+                    <option value="Kids Room Designs">Kids Room Designs</option>
+                    <option value="Kitcehn Wall Tiles Designs">Kitcehn Wall Tiles Designs</option>
+                    <option value="Balcony Designs">Balcony Designs</option> 
+                    <option value="Tv Unit Designs">TV Unit Designs</option>
+                    <option value="Bathroom Designs">Bathroom Designs</option>
+                    <option value="Pooja Mandir Designs">Pooja Mandir Designs</option>
+                    <option value="Dining Room Designs">Dining Room Designs</option>
+                    <option value="False Ceiling Designs">False Ceiling Designs</option>
+                    <option value="Flooring Designs">Flooring Designs</option>
+                    <option value="Wall Paint Designs">Wall Paint Designs</option>
+                    <option value="Wall Designs">Wall Designs</option>
+                    <option value="Window Designs">Window Designs</option>  
+                    <option value="Tiles Designs">Tiles Designs</option>
+                    <option value="Staircase Designs">Staircase Designs</option>
+                    <option value="Door Designs">Door Designs</option>
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dropdown Arrow Flip (HTML + CSS only)</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131a2b;
+      --text: #e9eefc;
+      --muted: #9fb1d1;
+      --accent: #6ea8fe;
+      --radius: 16px;
+    }
+
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial; background: var(--bg); color: var(--text); display: grid; place-items: center; min-height: 100vh; margin: 0; }
+    .wrap { display: grid; gap: 28px; width: min(720px, 92vw); }
+    .card { background: var(--card); padding: 22px; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+    h1 { margin: 0 0 12px; font-size: 22px; font-weight: 700; }
+    p { margin: 0 0 18px; color: var(--muted); }
+
+    /* ---------- Reusable chevron icon (pure CSS) ---------- */
+    .chev { display:inline-block; width: 10px; height: 10px; margin-left: .5rem; position: relative; }
+    .chev::before { content: ""; position: absolute; inset: 0; margin: auto; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .2s ease; }
+
+    /* ---------- Approach A: <details>/<summary> (no JS) ---------- */
+    details.dropdown { border: 1px solid #22304c; border-radius: 12px; overflow: hidden; }
+    details.dropdown[open] { border-color: #2f4b82; }
+    summary { list-style: none; cursor: pointer; display:flex; align-items:center; justify-content: space-between; padding: 14px 16px; font-weight: 600; }
+    /* hide default marker */
+    summary::-webkit-details-marker { display: none; }
+
+    /* flip arrow to up when open */
+    details[open] summary .chev::before { transform: rotate(-135deg); }
+
+    .menu { padding: 12px 16px 16px; border-top: 1px solid #22304c; display: grid; gap: 8px; }
+    .menu a { color: var(--text); text-decoration: none; padding: 8px 10px; border-radius: 10px; }
+    .menu a:hover { background: #1a2440; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Flip a dropdown arrow using only HTML + CSS</h1>
+      <p>Two zero-JS patterns: native <code>&lt;details&gt;</code> and a checkbox hack. The chevron is drawn with borders and rotated when open/checked.</p>
+
+       Approach A: details/summary -->
+      <!-- <details class="dropdown">
+        <summary>
+          Account
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="menu" role="menu">
+          <a href="#" role="menuitem">Profile</a>
+          <a href="#" role="menuitem">Settings</a>
+          <a href="#" role="menuitem">Log out</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</body>
+</html> --> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dropdown Hover Arrow Flip</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131a2b;
+      --text: #e9eefc;
+      --muted: #9fb1d1;
+      --radius: 16px;
+    }
+
+
+    /* ---------- Chevron arrow ---------- */
+    .chev { display:inline-block; width: 10px; height: 10px; margin-left: .5rem; position: relative; }
+    .chev::before { content: ""; position: absolute; inset: 0; margin: auto; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-135deg); transition: transform .2s ease; }
+
+    /* ---------- Dropdown ---------- */
+    .dropdown { position: relative; display: inline-block; border: 1px solid #22304c; border-radius: 12px; overflow: hidden; }
+    .dropdown-button { cursor: pointer; display:flex; align-items:center; justify-content: space-between; padding: 14px 16px; font-weight: 600; }
+
+    .dropdown-content { display: none; position: absolute; top: 100%; left: 0; min-width: 160px; background: var(--card); border:1px solid #22304c; border-radius: 12px; padding: 12px 0; z-index: 1; }
+    .dropdown-content a { display:block; padding: 10px 16px; text-decoration: none; color: var(--text); }
+    .dropdown-content a:hover { background: #1a2440; }
+
+    /* Show on hover */
+    .dropdown:hover .dropdown-content { display: block; }
+
+    /* Flip arrow down when hovered */
+    .dropdown:hover .chev::before { transform: rotate(45deg); }
+  </style>
+</head>
+<body>
+ 
+   
+      <div class="dropdown">
+        <div class="dropdown-button">
+          Menu <span class="chev" aria-hidden="true"></span>
+        </div>
+        <div class="dropdown-content">
+          <a href="#">Profile</a>
+          <a href="#">Settings</a>
+          <a href="#">Logout</a>
+        </div>
+      </div>
+    
+ 
+</body>
+</html>
+
+

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+     <section class="nav-bar" id="nav-bar">
+        <nav>
+        <div class="nav-bar-container">
+            <div class="nav-bar-left">
+                <a href=""><img src="" alt="logo"></a>
+                <div class="dropdown" id="myDropdown" tabindex="0">
+                 <a href="/pages/design_idea.html" class="dropdown-button" aria-haspopup="true" id="ddBtn">
+                 Design Idea<span class="chev" aria-hidden="true"></span>
+                 </a>
+                 <div class="dropdown-content" role="menu" aria-labelledby="ddBtn">
+                        <div class="options-grid">
+                        <a href="#" role="menuitem">Wardrobe Designs</a>
+                        <a href="#" role="menuitem">Modular Kitchen Designs</a>
+                        <a href="#" role="menuitem">Living Room Designs</a>
+                        <a href="#" role="menuitem">Master Bedroom Designs</a>
+                        <a href="#" role="menuitem">Kids Room Designs</a>
+                        <a href="#" role="menuitem">Kitchen Wall Tiles Designs</a>
+                        <a href="#" role="menuitem">Kitchen False Celling Designs</a>
+                        <a href="#" role="menuitem">Balcony Designs</a>
+                        <a href="#" role="menuitem">TV Unit Designs</a>
+                        <a href="#" role="menuitem">Bathroom Designs</a>
+                        <a href="#" role="menuitem">Pooja Mandir Designs</a>
+                        <a href="#" role="menuitem">Dining Room Designs</a>
+                        <a href="#" role="menuitem">False Celling Designs</a>
+                        <a href="#" role="menuitem">Wall Paint Designs</a>
+                        <a href="#" role="menuitem">Wall Designs </a>
+                        <a href="#" role="menuitem">Window Designs</a>
+                        <a href="#" role="menuitem">Tiles Designs</a>
+                        <a href="#" role="menuitem">Staircase Designs</a>
+                        <a href="#" role="menuitem">Door Designs</a>
+                        </div>
+                      
+                        
+                        
+                 </div>
+            </div>
+               
+                
+                <a href="">Cities</a>
+                <a href="">Trends</a>
+                <a href="">Guides</a>
+                <a href="">Kitchen Price Calculator</a>
+                <a href="">Our Portfolio</a>
+                <a href="">More</a>
+            </div>
+            <div class="nav-bar-right">
+                <a href="">STORE</a>
+                <a href="">Get Free Estimate</a>
+                <a href="">profile logo</a>
+            </div>
+        </div>
+    </nav>
+    </section>
+     
+    <section>
+        <div class="wrap">
+            <div class="hero-link">
+              <a href="/index.html">Home</a>
+              <span>|</span>
+              <a href="">Interior Design Idea</a>
+            </div><br>
+            <!-- <header>
+            <label class="search">
+                <span class="sr-only">Search cards</span>
+                <input id="search" type="search" placeholder="Search by title..." autocomplete="off" />
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2a8 8 0 105.293 14.293l3.854 3.853 1.414-1.414-3.853-3.854A8 8 0 0010 2zm0 2a6 6 0 110 12A6 6 0 0110 4z"/></svg>
+            </label>
+            </header> -->
+
+            <div class="design-hero">
+              <h1>Home Interior Designs</h1>
+              <p>
+                Discover the world of home interior design ideas to complement your style. From choosing the right furniture to selecting the perfect colour palette, these crafted interior design ideas will inspire you to create your dream home. Whether your taste is classic, contemporary, or modern Scandinavian, our team of interior designers and decor pros bring you the best home interior decoration ideas.
+              </p>
+              <br>
+              <hr style="border-color: #FC8BC0;">
+
+
+            </div>
+            <br>
+            <main class="grid" id="grid" aria-live="polite"></main>
+        </div>
+    </section>
+     <script>
+      const items = [
+      {title: 'Modular Kitchen Designs', desc: 'Cook up your favourite memories in these spectacular modular kitchens.', img: '/images/Modular_kitchen/img1.jpg',  tags:['Design']},
+      {title: 'Living Room Designs', desc: 'Choose from our curated list of living room designs that will suit your style and budget.', img: '/images/living_room/img1.jpg',  tags:['Design'] },
+      {title: 'Master Bedroom Designs', desc: 'Draw inspiration from our bedroom designs that reflect your personality and taste.', img: '/images/Master_bedroom/img2.jpg', tags:['Design']},
+      {title: 'Wardrobe Designs', desc: 'Delve into a wide range of wardrobe styles to suit your palate and pocket.', img: '/images/Wardrobe/img1.jpg', tags:['Design']},
+      {title: 'TV Units Designs', desc: 'Elevate your entertainment nook with these TV Unit designs to complement your living space.', img: '/images/Tv_unit/img1.jpg', tags:['Design']},
+      {title: 'Bathroom Designs', desc: 'Peek into stunning bathroom designs that can be customised to suit your personal taste.', img: '/images/Bathroom/img1.jpg', tags:['Design']},
+      {title: 'Kids Room Designs', desc: `Let your kid's imagination come to life with these tasteful and fun room designs.`, img: '/images/Kids_room/img1.jpg', tags:['Dance','Event']},
+      {title: 'Pooja Mandir Designs', desc: 'Craft a serene sanctum with Pooja room designs that radiate peace and positivity.', img: '/images/Pooja_mandir/img1.jpg', tags:['Design']},
+      {title: 'Kitchen Wall Tiles Designs', desc: 'Have some fun with your kitchen by introducing wall tiles that speak for themselves.', img: '/images/Kitchen_wall_tiles/img1.jpg', tags:['Design']},
+      {title: 'Balcony Designs', desc: 'With a view of your city skyline and sunset, unwind with our breathtaking balcony designs.', img: '/images/Balcony/img1.jpg', tags:['Design']},
+      {title: 'Wall Paint Designs', desc: 'Decorate your walls with colours that speak louder than words.', img: '/images', tags:['Design']},
+      {title: 'False Ceiling Designs', desc: 'Discover the magic of false ceilings that will make your home look more inviting and luxurious', img: '/images/Kitchen_false_ceiling/img8.jpg', tags:['Design']},
+      {title: 'Dining Room Designs', desc: 'Feast in style with dining room designs that serve up modern chic and timeless warmth.', img: '/images/Dining_room/img3.jpg', tags:['Design']},
+      {title: 'Kitchen False Ceiling Designs', desc: 'Jazz up your kitchen’s fifth wall with these spectacular false ceiling designs.', img: '/images/Kitchen_false_ceiling/img8.jpg', tags:['Design']},
+      {title: 'Wall Designs', desc: 'Turn blank walls into statement pieces with creative designs.', img: '/images', tags:['Design']},
+      {title: 'Tiles Designs', desc: 'Dive into a world of possibilities with tile designs that add character and charm to every corner.', img: '/images/', tags:['Design']},
+      {title: 'Door Designs', desc: 'Make a grand entrance with our curated door designs that blend style, security, and elegance.', img: '/images/', tags:['Design']},
+      {title: 'Staircase Designs', desc: 'Add flow to your space with staircase designs that connect spaces while making a statement.', img: '/images', tags:['Design']},
+      {title: 'Window Designs', desc: 'Sunlit turmeric hues and heartfelt rituals, pure and joyful.', img: '/images', tags:['Design']},
+     
+    ];
+
+    const grid = document.getElementById('grid');
+
+    function createCard({title, desc, img, tags=[]}){
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.tabIndex = 0;
+
+      card.innerHTML = `
+        <figure class="media">
+          <img src="${img}" alt="${title}" loading="lazy" />
+        </figure>
+        <div class="content">
+          <h3 class="title">${title}</h3>
+          <p class="desc">${desc}</p>
+          ${tags.length ? `<div class="meta">${tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>` : ''}
+        </div>
+      `;
+      return card;
+    }
+
+    function render(list){
+      grid.innerHTML = '';
+      list.forEach(item => grid.appendChild(createCard(item)));
+      if(!list.length){
+        grid.innerHTML = '<p style="grid-column:1/-1;opacity:.8">No results. Try a different search.</p>';
+      }
+    }
+
+    render(items);
+
+    const search = document.getElementById('search');
+    search.addEventListener('input', (e)=>{
+      const q = e.target.value.trim().toLowerCase();
+      const filtered = items.filter(i => i.title.toLowerCase().includes(q));
+      render(filtered);
+    });
+
+    window.addGridCard = function(data){
+      items.push(data);
+      render(items);
+    }
+  </script>
+
+    <script src="/JS/script.js"></script>
+</body>
+</html>
