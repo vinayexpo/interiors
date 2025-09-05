@@ -79,6 +79,44 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelector(".tablinks").click();
 });
 
+// Mobile Navigation Functionality
+(function () {
+  const hamburgerToggle = document.getElementById("hamburgerToggle");
+  const mobileNavOverlay = document.getElementById("mobileNavOverlay");
+  const closeMobileNav = document.getElementById("closeMobileNav");
+
+  if (!hamburgerToggle || !mobileNavOverlay) return;
+
+  function openMobileNav() {
+    hamburgerToggle.classList.add("active");
+    mobileNavOverlay.classList.add("active");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeMobileNavigation() {
+    hamburgerToggle.classList.remove("active");
+    mobileNavOverlay.classList.remove("active");
+    document.body.style.overflow = "";
+  }
+
+  hamburgerToggle.addEventListener("click", openMobileNav);
+  closeMobileNav.addEventListener("click", closeMobileNavigation);
+
+  // Close on overlay click
+  mobileNavOverlay.addEventListener("click", function (e) {
+    if (e.target === mobileNavOverlay) {
+      closeMobileNavigation();
+    }
+  });
+
+  // Close on escape key
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && mobileNavOverlay.classList.contains("active")) {
+      closeMobileNavigation();
+    }
+  });
+})();
+
 
 (self.webpackChunk_N_E = self.webpackChunk_N_E || []).push([
     [5696], {

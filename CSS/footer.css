@@ -303,13 +303,39 @@
     }
     .Footer_footerLocations__QUmxq {
         padding-bottom: 5px;
-        display: block
+        display: block;
+        gap: 20px
     }
     .Footer_incFoterlowm__Whi5x {
         flex-direction: column;
         gap: 10px;
         margin-bottom: 10px;
         border-bottom: 1px solid #747474
+    }
+    .Footer_keppInTouch__A6__3 {
+        text-align: center;
+        margin: 20px 0;
+    }
+    .Footer_keppInTouch__A6__3 li {
+        margin: 0 10px;
+        display: inline-block
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .Footer_assurance__IbgnS ul li {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+    .Footer_assurance__IbgnS ul li figure {
+        margin: 0 auto 10px;
+    }
+    .Footer_footerLocations__QUmxq {
+        gap: 15px
+    }
+    .Footer_otherResoures__tzSzY {
+        text-align: center
     }
 }
 

@@ -15,6 +15,12 @@
         <div class="nav-bar-container">
             <div class="nav-bar-left">
                 <a href=""><img src="" alt="logo"></a>
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-menu" id="hamburgerToggle" aria-label="Toggle navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
                 <div class="dropdown" id="myDropdown" tabindex="0">
                  <a href="/pages/design_idea.html" class="dropdown-button" aria-haspopup="true" id="ddBtn">
                  Design Idea<span class="chev" aria-hidden="true"></span>
@@ -62,6 +68,26 @@
             </div>
         </div>
     </nav>
+    
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <div class="mobile-nav-content">
+            <button class="close-mobile-nav" id="closeMobileNav">&times;</button>
+            <nav class="mobile-nav-links">
+                <a href="/pages/design_idea.html">Design Ideas</a>
+                <a href="#">Cities</a>
+                <a href="#">Trends</a>
+                <a href="#">Guides</a>
+                <a href="#">Kitchen Price Calculator</a>
+                <a href="#">Our Portfolio</a>
+                <a href="#">More</a>
+            </nav>
+            <div class="mobile-nav-actions">
+                <a href="#" class="mobile-cta">STORE</a>
+                <a href="#" class="mobile-cta primary">Get Free Estimate</a>
+            </div>
+        </div>
+    </div>
     </section>
     <section class="hero-section">
         <div class="hero-section-container">
